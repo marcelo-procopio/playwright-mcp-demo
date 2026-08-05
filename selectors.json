@@ -1,0 +1,63 @@
+{
+  "url": "https://www.saucedemo.com",
+  "login": {
+    "username": {
+      "css": "#user-name",
+      "dataTest": "[data-test='username']",
+      "name": "user-name",
+      "placeholder": "Username"
+    },
+    "password": {
+      "css": "#password",
+      "dataTest": "[data-test='password']",
+      "name": "password",
+      "placeholder": "Password"
+    },
+    "loginButton": {
+      "css": "#login-button",
+      "dataTest": "[data-test='login-button']",
+      "name": "login-button"
+    },
+    "errorMessage": {
+      "css": "h3[data-test='error']",
+      "dataTest": "[data-test='error']",
+      "container": ".error-message-container.error",
+      "sampleText": "Epic sadface: Username and password do not match any user in this service"
+    }
+  },
+  "products": {
+    "cartLink": "[data-test='shopping-cart-link']",
+    "cartBadge": "[data-test='shopping-cart-badge']",
+    "addToCartButton": "button[data-test^='add-to-cart']",
+    "removeButton": "button[data-test^='remove']",
+    "inventoryItem": ".inventory_item",
+    "inventoryItemName": ".inventory_item_name",
+    "inventoryItemPrice": ".inventory_item_price",
+    "inventoryItemImg": ".inventory_item_img img",
+    "sortSelect": "[data-test='product-sort-container']",
+    "title": "[data-test='title']",
+    "openMenu": "#react-burger-menu-btn",
+    "logoutLink": "[data-test='logout-sidebar-link']",
+    "resetAppStateLink": "[data-test='reset-sidebar-link']",
+    "closeMenu": "#react-burger-cross-btn"
+  },
+  "cart": {
+    "checkoutButton": "[data-test='checkout']",
+    "cartItem": ".cart_item"
+  },
+  "checkout": {
+    "firstName": "[data-test='firstName']",
+    "lastName": "[data-test='lastName']",
+    "postalCode": "[data-test='postalCode']",
+    "continueButton": "[data-test='continue']",
+    "finishButton": "[data-test='finish']",
+    "completeHeader": "[data-test='complete-header']",
+    "errorMessage": "[data-test='error']",
+    "successMessage": "Thank you for your order!",
+    "errors": {
+      "firstNameRequired": "Error: First Name is required",
+      "lastNameRequired": "Error: Last Name is required",
+      "postalCodeRequired": "Error: Postal Code is required"
+    }
+  }
+}

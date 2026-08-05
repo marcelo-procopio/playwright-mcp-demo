@@ -1,0 +1,30 @@
+{
+  "xssPayloads": [
+    {
+      "id": "script_alert",
+      "value": "<script>alert(1)</script>"
+    },
+    {
+      "id": "img_onerror",
+      "value": "<img src=x onerror=alert(1)>"
+    },
+    {
+      "id": "svg_onload",
+      "value": "<svg/onload=alert(1)>"
+    }
+  ],
+  "jsonBreakers": [
+    {
+      "id": "quote_and_brace",
+      "value": "\",\"admin\":true,\""
+    },
+    {
+      "id": "backslash_escape",
+      "value": "\\\\\\\"}"
+    },
+    {
+      "id": "newline_and_nullish",
+      "value": "line1\\nline2\\t{}"
+    }
+  ]
+}

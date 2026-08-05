@@ -1,0 +1,37 @@
+[
+  {
+    "id": "valid_user",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "shouldSucceed": true,
+    "expectedError": null
+  },
+  {
+    "id": "incorrect_password",
+    "username": "standard_user",
+    "password": "wrong_password",
+    "shouldSucceed": false,
+    "expectedError": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "id": "locked_out_user",
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "shouldSucceed": false,
+    "expectedError": "Epic sadface: Sorry, this user has been locked out."
+  },
+  {
+    "id": "problem_user",
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "shouldSucceed": true,
+    "expectedError": null
+  },
+  {
+    "id": "performance_glitch_user",
+    "username": "performance_glitch_user",
+    "password": "secret_sauce",
+    "shouldSucceed": true,
+    "expectedError": null
+  }
+]
